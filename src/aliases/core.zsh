@@ -7,4 +7,4 @@ alias rmv="rm -rfv"
 alias lsa="ls -a"
 alias open=xdg-open
 alias dush="du -sh * | sort -sh "
-alias dush.="dush * .* | sort -sh "
+alias dush.="du -sh * .* | sort -sh "
